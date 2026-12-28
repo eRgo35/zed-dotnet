@@ -1,3 +1,21 @@
+<p align="center">
+  <img src="docs/images/readme/hero.svg" width="100%" alt="WPF XAML for Zed. In a XAML file, the completion list after StaticResource offers Inverse, LibAccentBrush from LibResources.xaml, AccentBrush from App.xaml, and ResourceKey.">
+</p>
+
+<p align="center">
+  <a href="https://github.com/eRgo35/zed-dotnet/releases/latest"><img src="https://img.shields.io/github/v/release/eRgo35/zed-dotnet" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0B6E5F" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="#requirements"><b>Requirements</b></a> ·
+  <a href="#install-dev-extension"><b>Install</b></a> ·
+  <a href="#settings">Settings</a> ·
+  <a href="https://github.com/eRgo35/wpf-xaml-language-server">Language server</a>
+</p>
+
+<p align="center"><sub>The editor is drawn; the suggestions are real answers from wpf-xaml-ls 0.2.0 on its sample project.</sub></p>
+
 # WPF XAML for Zed
 
 Zed support for WPF `.xaml` files: syntax highlighting, plus a language server
@@ -13,6 +31,12 @@ Visual Studio–style completion for controls, properties, values and resources,
 - the outline
 
 Works on Linux. There is no visual preview yet; to run the app itself on Linux, use Proton (Wine).
+
+## How it works
+
+<p align="center">
+  <img src="docs/images/readme/how-it-works.svg" width="100%" alt="You edit a XAML file in Zed. This extension highlights it and starts the wpf-xaml-ls language server, which reads your project code, resources and the WPF assemblies.">
+</p>
 
 ## Requirements
 
